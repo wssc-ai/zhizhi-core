@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Context optimizer",
+    "description": "Lazy tool loading, special-marker escaping for user input, and concise output guidance."
+  }
+}

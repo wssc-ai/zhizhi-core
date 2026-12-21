@@ -1,0 +1,15 @@
+# 依赖与本机环境
+node_modules/
+.env
+.env.*
+
+# 日志与临时产物
+*.log
+*.log.old
+*.tgz
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

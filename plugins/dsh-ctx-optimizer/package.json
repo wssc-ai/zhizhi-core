@@ -1,0 +1,40 @@
+{
+  "name": "dsh-ctx-optimizer",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: lazy tool loading via tool_search, special-marker escaping for user input, and concise output guidance.",
+  "license": "MIT",
+  "author": "wssc-ai",
+  "homepage": "https://github.com/wssc-ai/zhizhi-core/tree/main/plugins/dsh-ctx-optimizer",
+  "bugs": {
+    "url": "https://github.com/wssc-ai/zhizhi-core/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wssc-ai/zhizhi-core.git",
+    "directory": "plugins/dsh-ctx-optimizer"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "context",
+    "tools"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
